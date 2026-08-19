@@ -1,0 +1,357 @@
+WORKER / INJURY & RECOVERY FORM
+AI PROMPT HISTORY
+================================
+
+Project: Exercise 2 – Worker Injury & Recovery Form
+Technology: HTML, CSS, JavaScript
+
+
+PROMPT 1 – INITIAL REQUIREMENT
+------------------------------
+
+Create an interactive web page based on the provided Worker /
+Injury & Recovery PDF.
+
+Use HTML, CSS and JavaScript.
+
+Keep the content, terminology and overall structure of the
+provided PDF while converting it into an interactive web form.
+
+
+PROMPT 2 – FORM STRUCTURE
+--------------------------
+
+Create the HTML structure for the Worker form.
+
+Include the relevant sections from the PDF such as:
+
+- Claim Number
+- Work Status
+- Work Type
+- Return Date
+- Expected Return Date
+- Recovery
+- Pain Level
+- Medical Treatment
+- Medical Provider
+- Provider Type
+- Medication
+- Medication Name
+- Home Exercises
+- Additional Information
+- Declaration / certification
+- Submission Summary
+
+Keep the form organized as a professional paper-style document.
+
+
+PROMPT 3 – INTERACTIVE OPTIONS
+------------------------------
+
+Make the radio button and option fields interactive.
+
+When the user selects an option, visually highlight the selected
+option.
+
+Use a green selected state and display a green tick mark on the
+selected option.
+
+Unselected options should remain visually neutral.
+
+
+PROMPT 4 – GREEN COMPLETION INDICATORS
+---------------------------------------
+
+Add green completion indicators to the Worker form.
+
+When a relevant field or question has been answered, show a
+green tick to indicate that the information has been completed.
+
+For example:
+
+Claim Number        ✓
+Work Status         ✓
+Work Type           ✓
+Recovery            ✓
+Pain Level          ✓
+Medical Treatment   ✓
+
+The indicators should update dynamically when the user changes
+the form values.
+
+
+PROMPT 5 – CONDITIONAL FIELDS
+-----------------------------
+
+Implement conditional form behaviour using JavaScript.
+
+If the user selects an answer that requires additional information,
+display the related fields.
+
+For example, if Medical Treatment is selected as Yes, display
+the relevant medical provider information.
+
+If Medication is selected as Yes, display the medication name
+field.
+
+The page should update without requiring a browser refresh.
+
+
+PROMPT 6 – PAIN LEVEL
+---------------------
+
+Add an interactive pain level control.
+
+The user should be able to select a pain level from the available
+range.
+
+Display the selected pain value dynamically next to the control.
+
+The selected pain level should also appear correctly in the
+submission summary.
+
+
+PROMPT 7 – SUBMISSION SUMMARY
+-----------------------------
+
+Create a dynamic Submission Summary section.
+
+The summary should reflect the information entered or selected
+by the user.
+
+For example:
+
+Claim Number
+Work Status
+Work Type
+Recovery
+Pain Level
+Medical Treatment
+Medical Provider
+Medication
+Medication Name
+Home Exercises
+Additional Information
+
+If a value has not been provided, display an appropriate
+"Not provided" value.
+
+If an option has been selected, show the selected value and
+green completion indicator where appropriate.
+
+
+PROMPT 8 – GLASSMORPHISM UI
+---------------------------
+
+Improve the visual design of the Worker form while keeping the
+original content unchanged.
+
+Add subtle glassmorphism effects using:
+
+- Semi-transparent backgrounds
+- Backdrop blur
+- Soft shadows
+- Rounded cards
+- Subtle borders
+- Professional spacing
+
+The design should still look like a professional digital
+paper form rather than a completely different application.
+
+
+PROMPT 9 – MICRO ANIMATIONS
+----------------------------
+
+Add subtle micro animations to improve the user experience.
+
+Include animations such as:
+
+- Smooth option selection
+- Green tick appearance
+- Hover effects
+- Button hover transitions
+- Smooth conditional section appearance
+- Subtle card transitions
+
+Keep the animations professional and not excessive.
+
+
+PROMPT 10 – RESPONSIVE DESIGN
+-----------------------------
+
+Make the Worker form responsive.
+
+The page should work correctly on:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Use CSS media queries and responsive layouts.
+
+Make sure form fields and option cards remain readable on smaller
+screens.
+
+
+PROMPT 11 – DOCUMENT HEADER AND FOOTER
+---------------------------------------
+
+Recreate the document-style header and footer from the PDF.
+
+Include the provided logo/image where appropriate.
+
+Maintain:
+
+- Header
+- Logo
+- Document title
+- Footer
+- Page information
+- Required document content
+
+The final page should resemble a professional official form.
+
+
+PROMPT 12 – PRINT / SAVE PDF
+----------------------------
+
+Add print support to the Worker form.
+
+When the user selects Print / Save PDF, open the browser print
+dialog.
+
+Create print-specific CSS so that:
+
+- Navigation controls are hidden
+- Unnecessary interactive elements are hidden
+- The document remains readable
+- The selected values remain visible
+- Green completion states remain visible where appropriate
+- The page resembles the original paper document
+
+
+PROMPT 13 – JAVASCRIPT FUNCTIONALITY
+------------------------------------
+
+Use JavaScript to implement the interactive behaviour.
+
+The JavaScript should handle:
+
+- Radio button selection
+- Green tick indicators
+- Input completion
+- Conditional fields
+- Pain level updates
+- Submission summary
+- Form validation
+- Sample data
+- Dynamic UI updates
+
+
+PROMPT 14 – FORM VALIDATION
+----------------------------
+
+Add simple client-side validation.
+
+Identify required fields and prevent submission when required
+information is missing.
+
+Display a clear message to the user explaining what needs to
+be completed.
+
+When all required information has been entered, show the
+successful completion state.
+
+
+PROMPT 15 – SAMPLE DATA
+------------------------
+
+Add a sample-data feature so that the form can be demonstrated
+quickly during the presentation.
+
+When the sample data button is clicked, populate appropriate
+fields with example values.
+
+The green completion indicators and submission summary should
+update automatically after the sample data is loaded.
+
+
+PROMPT 16 – FINAL UI IMPROVEMENT
+--------------------------------
+
+Make the Worker form look simple, dynamic and professional.
+
+Keep the original content unchanged.
+
+Use:
+
+- Glassmorphism
+- Micro animations
+- Green completion ticks
+- Smooth transitions
+- Responsive design
+- Professional typography
+- Clean option cards
+- Clear submission summary
+
+Do not add unnecessary functionality that changes the purpose
+of the original form.
+
+
+PROMPT 17 – TESTING
+-------------------
+
+Test the Worker form using different datasets.
+
+Test the following:
+
+1. Load the page with empty fields.
+2. Select different Work Status options.
+3. Select different Work Type options.
+4. Select Recovery options.
+5. Change the Pain Level.
+6. Select Medical Treatment.
+7. Test conditional medical fields.
+8. Test Medication options.
+9. Test conditional medication fields.
+10. Verify green completion ticks.
+11. Verify the Submission Summary.
+12. Test validation.
+13. Test sample data.
+14. Test responsive design.
+15. Test Print / Save PDF.
+
+
+PROMPT 18 – FINAL CODE REVIEW
+-----------------------------
+
+Review the complete HTML, CSS and JavaScript implementation.
+
+Make sure:
+
+- The page loads without errors.
+- All buttons work.
+- All radio buttons work.
+- Green ticks update correctly.
+- Conditional fields work.
+- Submission Summary updates correctly.
+- Sample data works.
+- Print functionality works.
+- The layout is responsive.
+- The original form content has not been unnecessarily changed.
+
+
+FINAL DEVELOPMENT NOTE
+----------------------
+
+AI assistance was used during the development of this exercise
+for HTML structure, CSS styling, JavaScript functionality,
+debugging, responsive design, dynamic behaviour, glassmorphism,
+micro animations and green completion indicators.
+
+The implementation was manually tested and adjusted in the
+browser.
+
+The use of AI assistance is disclosed in the project README and
+demonstration video as required by the assignment.

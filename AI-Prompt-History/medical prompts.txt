@@ -1,0 +1,196 @@
+MEDICAL & TRAVEL EXPENSE REQUEST
+AI PROMPT HISTORY
+================================
+
+Project: Exercise 1 – Medical & Travel Expense Request
+Technology: HTML, CSS, JavaScript
+
+
+PROMPT 1 – INITIAL REQUIREMENT
+------------------------------
+
+Create an interactive web page based on the provided Medical &
+Travel Expense Request PDF.
+
+Use only HTML, CSS and JavaScript.
+
+The web page should reproduce the important content and structure
+of the PDF, including the header, logo, form sections, tables,
+footer and other document elements.
+
+
+PROMPT 2 – MAKE THE FORM INTERACTIVE
+-------------------------------------
+
+Convert the Medical & Travel Expense Request form into an
+interactive web page.
+
+Users should be able to enter information into the form and
+interact with the different sections.
+
+Use JavaScript to handle the interactions dynamically instead of
+creating a completely static HTML page.
+
+
+PROMPT 3 – DYNAMIC EXPENSE ROWS
+--------------------------------
+
+Add dynamic functionality to the expense tables.
+
+When the user clicks "+ Add expense" or "+ Add trip", JavaScript
+should create a new row in the appropriate table.
+
+The user should be able to add multiple rows and remove rows
+without refreshing the page.
+
+
+PROMPT 4 – DYNAMIC CALCULATION
+------------------------------
+
+Make the reimbursement total dynamic.
+
+When users enter paid amounts in the expense rows, automatically
+calculate the total requested reimbursement using JavaScript.
+
+If a row is removed or an amount is changed, the total should
+update automatically.
+
+
+PROMPT 5 – GREEN COMPLETION TICK
+---------------------------------
+
+Add a green tick indicator for completed form fields or sections.
+
+When the user fills the required information, show a green
+completion indicator.
+
+The selected/completed state should be visually clear to the user.
+
+
+PROMPT 6 – IMPROVE THE UI
+-------------------------
+
+Improve the visual design while keeping the original content
+and professional paper-form appearance.
+
+Add subtle glassmorphism, professional spacing, soft shadows,
+rounded cards, hover effects and micro animations.
+
+Do not change the important content from the original document.
+
+
+PROMPT 7 – RESPONSIVE DESIGN
+----------------------------
+
+Make the Medical & Travel Expense Request page responsive.
+
+It should work properly on desktop, laptop, tablet and mobile
+screen sizes.
+
+Use CSS media queries and responsive layouts.
+
+
+PROMPT 8 – PROFESSIONAL DOCUMENT STYLE
+---------------------------------------
+
+Make the page look like a professional digital version of a
+paper form.
+
+Keep the document structure clear and readable.
+
+Use a professional colour palette, subtle animations,
+glassmorphism effects and green completion indicators without
+making the design too complicated.
+
+
+PROMPT 9 – LOGO / IMAGE
+-----------------------
+
+Add the provided WCB logo/image to the Medical & Travel Expense
+Request page.
+
+The logo should appear in the header and should maintain the
+professional appearance of the original document.
+
+
+PROMPT 10 – PRINT / SAVE AS PDF
+-------------------------------
+
+Add print support to the Medical & Travel Expense Request page.
+
+When the user selects Print / Save PDF, the browser print dialog
+should open.
+
+Use print-specific CSS so unnecessary interactive controls are
+hidden when printing and the form retains a professional
+document layout.
+
+
+PROMPT 11 – JAVASCRIPT IMPROVEMENTS
+------------------------------------
+
+Review the JavaScript and make sure the following work correctly:
+
+- Add expense row
+- Remove expense row
+- Add trip row
+- Remove trip row
+- Dynamic total calculation
+- Input changes
+- Completion indicators
+- Form submission behaviour
+- Sample data loading
+
+Make sure the page does not require a refresh when the data changes.
+
+
+PROMPT 12 – FINAL UI IMPROVEMENT
+--------------------------------
+
+Make the Medical & Travel Expense Request page look dynamic,
+simple and professional.
+
+Keep the content unchanged.
+
+Use:
+
+- Glassmorphism
+- Micro animations
+- Hover effects
+- Green completion ticks
+- Responsive design
+- Professional typography
+- Clean tables
+- Smooth transitions
+
+The final result should still resemble a professional paper form.
+
+
+PROMPT 13 – TESTING
+-------------------
+
+Test the page using different amounts of data.
+
+For example:
+
+1. Start with zero expenses.
+2. Add one expense.
+3. Add multiple expenses.
+4. Change an amount.
+5. Remove an expense.
+6. Verify that the total updates.
+7. Complete form fields and verify green ticks.
+8. Test the responsive layout.
+9. Test Print / Save PDF.
+
+
+FINAL DEVELOPMENT NOTE
+----------------------
+
+AI assistance was used during the development of this exercise
+for HTML structure, CSS styling, JavaScript functionality,
+debugging, dynamic behaviour, responsive design and UI
+improvements.
+
+The final implementation was tested and adjusted manually in
+the browser.

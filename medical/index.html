@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Medical & Travel Expense Request</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <main class="app-shell">
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+    <header class="app-header">
+
+      <!-- WCB MANITOBA LOGO -->
+      <div class="brand">
+        <img
+          src="assets/lo.jpeg"
+          alt="Workers Compensation Board of Manitoba"
+          class="wcb-logo"
+        />
+      </div>
+
+      <!-- PAGE TITLE -->
+      <div class="header-content">
+
+        <p class="eyebrow">
+          Interactive expense form
+        </p>
+
+        <h1>
+          Medical &amp; Travel Expense Request
+        </h1>
+
+        <p class="subtitle">
+          Request reimbursement for eligible medical and travel expenses.
+        </p>
+
+      </div>
+
+      <!-- CLAIM NUMBER -->
+      <label class="claim-control">
+
+        Claim number
+
+        <input
+          id="claimNumber"
+          type="text"
+          value="20042047"
+          placeholder="Enter claim number"
+        />
+
+      </label>
+
+    </header>
+
+
+    <!-- =========================================
+         TOOLBAR
+    ========================================== -->
+    <section class="glass-toolbar no-print">
+
+      <div>
+        <span class="green-dot"></span>
+
+        Changes are reflected in your review instantly
+      </div>
+
+      <div class="toolbar-actions">
+
+        <button
+          id="loadSample"
+          type="button"
+          class="secondary"
+        >
+          Load sample
+        </button>
+
+        <button
+          id="printButton"
+          type="button"
+          class="secondary"
+        >
+          Print / Save PDF
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- =========================================
+         MAIN FORM
+    ========================================== -->
+    <form
+      id="expenseForm"
+      class="paper"
+      novalidate
+    >
+
+      <!-- FORM HEADER -->
+      <div class="paper-heading">
+
+        <div>
+
+          <p class="eyebrow">
+            Worker reimbursement request
+          </p>
+
+          <h2>
+            Expense details
+          </h2>
+
+        </div>
+
+
+        <div class="worker-meta">
+
+          <label>
+
+            Worker name
+
+            <input
+              id="workerName"
+              type="text"
+              placeholder="Enter your full name"
+            />
+
+          </label>
+
+          <span id="entryCount">
+            0 expenses added
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <!-- =========================================
+           PRESCRIPTION DRUGS
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="prescriptions"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Prescription Drugs
+            </h3>
+
+            <p>
+              Add prescribed medication purchases.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add expense
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Drug name
+                </th>
+
+                <th>
+                  Date purchased
+                </th>
+
+                <th>
+                  Prescription date
+                </th>
+
+                <th>
+                  Healthcare provider
+                </th>
+
+                <th>
+                  Paid amount
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           OVER THE COUNTER DRUGS
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="otc"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Over-the-Counter Drugs
+            </h3>
+
+            <p>
+              Include a reason for the purchase.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add expense
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Drug name
+                </th>
+
+                <th>
+                  Date purchased
+                </th>
+
+                <th>
+                  Paid amount
+                </th>
+
+                <th>
+                  Seller's name
+                </th>
+
+                <th>
+                  Reason
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           MEDICAL SUPPLIES
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="supplies"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Bandages, Braces &amp; Medical Supplies
+            </h3>
+
+            <p>
+              Tell us whether the item was prescribed.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add expense
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Item purchased
+                </th>
+
+                <th>
+                  Date purchased
+                </th>
+
+                <th>
+                  Prescribed?
+                </th>
+
+                <th>
+                  Healthcare provider
+                </th>
+
+                <th>
+                  Paid amount
+                </th>
+
+                <th>
+                  Seller's name
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           PARKING
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="parking"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Parking for Medical Appointments
+            </h3>
+
+            <p>
+              Provide the facility address and meter number
+              if applicable.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add expense
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Facility address
+                </th>
+
+                <th>
+                  Appointment date
+                </th>
+
+                <th>
+                  Paid amount
+                </th>
+
+                <th>
+                  Meter used?
+                </th>
+
+                <th>
+                  Meter number
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           MILEAGE
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="mileage"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Mileage to Medical Appointments
+            </h3>
+
+            <p>
+              The WCB generally reimburses transportation
+              costs above normal work travel.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add trip
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Appointment date
+                </th>
+
+                <th>
+                  Medical facility address
+                </th>
+
+                <th>
+                  Workplace address
+                </th>
+
+                <th>
+                  Round-trip km
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           BUS / TAXI FARE
+      ========================================== -->
+      <section
+        class="expense-section"
+        data-section="fare"
+      >
+
+        <div class="section-title">
+
+          <div class="check-icon">
+            ✓
+          </div>
+
+          <div>
+
+            <h3>
+              Bus or Taxi Fare
+            </h3>
+
+            <p>
+              Taxi expenses require pre-approval from your
+              WCB representative.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            class="add-row"
+          >
+            + Add trip
+          </button>
+
+        </div>
+
+
+        <div class="table-wrap">
+
+          <table>
+
+            <thead>
+
+              <tr>
+
+                <th>
+                  Appointment date
+                </th>
+
+                <th>
+                  Starting point
+                </th>
+
+                <th>
+                  Medical facility
+                </th>
+
+                <th>
+                  Travel method
+                </th>
+
+                <th>
+                  Total fare
+                </th>
+
+                <th></th>
+
+              </tr>
+
+            </thead>
+
+            <tbody></tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================================
+           LIVE REVIEW
+      ========================================== -->
+      <section class="review-card">
+
+        <div>
+
+          <p class="eyebrow">
+            Live review
+          </p>
+
+          <h3>
+            Total requested reimbursement
+          </h3>
+
+          <p>
+            Only rows with a paid amount are included
+            in the total.
+          </p>
+
+        </div>
+
+        <strong id="totalAmount">
+          $0.00
+        </strong>
+
+      </section>
+
+
+      <!-- =========================================
+           PRIVACY
+      ========================================== -->
+      <label class="privacy">
+
+        <input
+          id="privacy"
+          type="checkbox"
+        />
+
+        <span>
+          I understand that the Privacy Notice applies
+          to the personal information collected in this form.
+        </span>
+
+      </label>
+
+
+      <!-- =========================================
+           SUBMIT
+      ========================================== -->
+      <div class="submit-row">
+
+        <span
+          id="formMessage"
+          role="status"
+        ></span>
+
+        <button
+          id="submitButton"
+          type="submit"
+        >
+          Submit expense request
+          <span>✓</span>
+        </button>
+
+      </div>
+
+    </form>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer>
+
+      <span>
+        333 Broadway, Winnipeg, MB R3C 4W3
+      </span>
+
+      <span>
+        Phone: (204) 954-4321 · wcb.mb.ca
+      </span>
+
+      <span id="footerPage">
+        Page 1 of 1
+      </span>
+
+    </footer>
+
+  </main>
+
+
+  <!-- =========================================
+       REMOVE ROW TEMPLATE
+  ========================================== -->
+  <template id="removeButton">
+
+    <button
+      type="button"
+      class="remove-row"
+      aria-label="Remove row"
+    >
+      ×
+    </button>
+
+  </template>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

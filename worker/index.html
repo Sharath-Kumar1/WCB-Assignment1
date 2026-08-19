@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WCB Worker Progress Report</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div class="app">
+
+    <!-- =========================================
+         TOP HEADER
+    ========================================== -->
+
+    <header class="top-header">
+
+        <div class="logo-section">
+
+            <img
+                src="assets/log.jpeg"
+                alt="Workers Compensation Board of Manitoba"
+                class="wcb-logo"
+            >
+
+        </div>
+
+        <div class="header-title">
+
+            <span class="eyebrow">
+                WORKER FORM
+            </span>
+
+            <h1>
+                Worker Progress Report
+            </h1>
+
+            <p>
+                Keep your claim information up to date.
+            </p>
+
+        </div>
+
+        <div class="claim-box">
+
+            <label>
+                Claim No.
+            </label>
+
+            <input
+                type="text"
+                id="claimNumber"
+                value="20042047"
+            >
+
+            <span class="claim-type">
+                WP
+            </span>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         PROGRESS NAVIGATION
+    ========================================== -->
+
+    <div class="progress-container">
+
+        <div class="progress-top">
+
+            <span id="pageTitle">
+                Return to Work & Recovery
+            </span>
+
+            <span id="progressText">
+                Page 1 of 3
+            </span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div
+                class="progress-fill"
+                id="progressFill">
+            </div>
+
+        </div>
+
+        <div class="page-dots">
+
+            <button
+                class="page-dot active"
+                data-page="1">
+                <span>1</span>
+                <small>Work</small>
+            </button>
+
+            <button
+                class="page-dot"
+                data-page="2">
+                <span>2</span>
+                <small>Health</small>
+            </button>
+
+            <button
+                class="page-dot"
+                data-page="3">
+                <span>3</span>
+                <small>Declaration</small>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         FORM
+    ========================================== -->
+
+    <main class="form-container">
+
+        <form id="wcbForm">
+
+
+            <!-- =====================================
+                 PAGE 1
+            ====================================== -->
+
+            <section
+                class="form-page active"
+                data-page="1">
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            CLAIM UPDATE
+                        </span>
+
+                        <h2>
+                            Return to Work
+                        </h2>
+
+                        <p>
+                            Please provide the latest information about your return to work.
+                        </p>
+
+                    </div>
+
+                    <div class="page-number">
+                        01
+                    </div>
+
+                </div>
+
+
+                <!-- RETURN STATUS -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+                            <h3>
+                                Return to Work
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="returnStatus"
+                                value="not-missed"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I have not missed time from work
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="returnStatus"
+                                value="not-returned"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I have not returned to work
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="returnStatus"
+                                value="returned"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I returned to work on:
+
+                                <input
+                                    type="date"
+                                    id="returnDate"
+                                    class="inline-input"
+                                >
+
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- WORK STATUS -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+                            <h3>
+                                I am working
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid four">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="workStatus"
+                                value="full-regular"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                Full duties, regular hours
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="workStatus"
+                                value="full-reduced"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                Full duties, reduced hours
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="workStatus"
+                                value="modified-regular"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                Modified duties, regular hours
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="workStatus"
+                                value="modified-reduced"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                Modified duties, reduced hours
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <label class="option">
+
+                        <input
+                            type="radio"
+                            name="workStatus"
+                            value="other"
+                        >
+
+                        <span class="custom-check"></span>
+
+                        <span class="option-text">
+                            Other
+                        </span>
+
+                        <input
+                            type="text"
+                            class="text-input"
+                            placeholder="Please specify"
+                        >
+
+                    </label>
+
+                </div>
+
+
+                <!-- RETURN PROGRESS -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+                            <h3>
+                                My return to work is going:
+                            </h3>
+                        </div>
+
+                    </div>
+
+                    <textarea
+                        id="returnProgress"
+                        placeholder="Tell us how your return to work is going..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- EXPECTED RETURN -->
+
+                <div class="form-card">
+
+                    <div class="field-header">
+
+                        <label>
+                            I expect to return to work on:
+                        </label>
+
+                        <span
+                            class="field-tick"
+                            data-for="expectedReturn">
+                            ✓
+                        </span>
+
+                    </div>
+
+                    <input
+                        type="date"
+                        id="expectedReturn"
+                    >
+
+                </div>
+
+
+                <!-- CONCERNS -->
+
+                <div class="form-card">
+
+                    <div class="field-header">
+
+                        <label>
+                            I have the following concerns about returning to work:
+                        </label>
+
+                        <span
+                            class="field-tick"
+                            data-for="concerns">
+                            ✓
+                        </span>
+
+                    </div>
+
+                    <textarea
+                        id="concerns"
+                        placeholder="Enter your concerns..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- EMPLOYER CONTACT -->
+
+                <div class="form-card">
+
+                    <div class="grid-two">
+
+                        <div class="field-wrapper">
+
+                            <div class="field-header">
+
+                                <label>
+                                    I was most recently in contact with:
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="employerContact">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="text"
+                                id="employerContact"
+                                placeholder="Name of employer contact"
+                            >
+
+                        </div>
+
+
+                        <div class="field-wrapper">
+
+                            <div class="field-header">
+
+                                <label>
+                                    Date
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="contactDate">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="date"
+                                id="contactDate"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECOVERY -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Recovery
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="recovery"
+                                value="not-recovered"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I have not fully recovered from my workplace injury.
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="recovery"
+                                value="recovered"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I have fully recovered from my workplace injury.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-card">
+
+                    <div class="field-header">
+
+                        <label>
+                            I have provided the following comments about my recovery:
+                        </label>
+
+                        <span
+                            class="field-tick"
+                            data-for="recoveryComments">
+                            ✓
+                        </span>
+
+                    </div>
+
+                    <textarea
+                        id="recoveryComments"
+                        placeholder="Enter recovery comments..."
+                    ></textarea>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 PAGE 2
+            ====================================== -->
+
+            <section
+                class="form-page"
+                data-page="2">
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            HEALTH UPDATE
+                        </span>
+
+                        <h2>
+                            Pain & Medical Treatment
+                        </h2>
+
+                        <p>
+                            Provide information about your current treatment and recovery.
+                        </p>
+
+                    </div>
+
+                    <div class="page-number">
+                        02
+                    </div>
+
+                </div>
+
+
+                <!-- PAIN -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Current Pain / Discomfort
+                            </h3>
+
+                            <p>
+                                Rate your current pain from 1 to 10.
+                            </p>
+
+                        </div>
+
+                        <div class="pain-value">
+
+                            <span id="painValue">
+                                5
+                            </span>
+
+                            /10
+
+                        </div>
+
+                    </div>
+
+
+                    <input
+                        type="range"
+                        id="painRange"
+                        min="1"
+                        max="10"
+                        value="5"
+                    >
+
+                    <div class="range-labels">
+
+                        <span>
+                            1 — No pain
+                        </span>
+
+                        <span>
+                            10 — Severe pain
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MEDICAL TREATMENT -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Medical Treatment
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="medicalTreatment"
+                                value="no"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am not continuing to receive medical treatment for my workplace injury.
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="medicalTreatment"
+                                value="yes"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am continuing to receive medical treatment for my workplace injury from:
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <div
+                        id="medicalDetails"
+                        class="conditional-section hidden">
+
+                        <div class="grid-two">
+
+                            <div>
+
+                                <label>
+                                    Medical Provider Type
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="providerType"
+                                    placeholder="e.g. Doctor, Physiotherapist"
+                                >
+
+                            </div>
+
+                            <div>
+
+                                <label>
+                                    Medical Provider Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="providerName"
+                                    placeholder="Provider name"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LAST TREATMENT -->
+
+                <div class="form-card">
+
+                    <div class="grid-two">
+
+                        <div>
+
+                            <div class="field-header">
+
+                                <label>
+                                    My last medical treatment was
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="lastTreatmentDate">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="date"
+                                id="lastTreatmentDate"
+                            >
+
+                        </div>
+
+                        <div>
+
+                            <div class="field-header">
+
+                                <label>
+                                    Medical Provider Name
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="lastProvider">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="text"
+                                id="lastProvider"
+                                placeholder="Provider name"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NEXT TREATMENT -->
+
+                <div class="form-card">
+
+                    <div class="grid-two">
+
+                        <div>
+
+                            <div class="field-header">
+
+                                <label>
+                                    My next medical treatment is
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="nextTreatmentDate">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="date"
+                                id="nextTreatmentDate"
+                            >
+
+                        </div>
+
+                        <div>
+
+                            <div class="field-header">
+
+                                <label>
+                                    Medical Provider Name
+                                </label>
+
+                                <span
+                                    class="field-tick"
+                                    data-for="nextProvider">
+                                    ✓
+                                </span>
+
+                            </div>
+
+                            <input
+                                type="text"
+                                id="nextProvider"
+                                placeholder="Provider name"
+                            >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CHIRO -->
+
+                <div class="form-card">
+
+                    <div class="field-header">
+
+                        <label>
+                            I am attending a Chiropractor or Physiotherapist
+                        </label>
+
+                        <span
+                            class="field-tick"
+                            data-for="frequency">
+                            ✓
+                        </span>
+
+                    </div>
+
+                    <input
+                        type="text"
+                        id="frequency"
+                        placeholder="Frequency"
+                    >
+
+                </div>
+
+
+                <!-- MEDICATION -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Medication
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="medication"
+                                value="no"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am not taking medication for my workplace injury.
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="medication"
+                                value="yes"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am taking medication for my workplace injury:
+                            </span>
+
+                        </label>
+
+                    </div>
+
+
+                    <div
+                        id="medicationDetails"
+                        class="conditional-section hidden">
+
+                        <div class="field-header">
+
+                            <label>
+                                Name of prescribed medication
+                            </label>
+
+                            <span
+                                class="field-tick"
+                                data-for="medicationName">
+                                ✓
+                            </span>
+
+                        </div>
+
+                        <input
+                            type="text"
+                            id="medicationName"
+                            placeholder="Medication name"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- HOME EXERCISES -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Home Exercises
+                            </h3>
+
+                            <p>
+                                Select one:
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="options-grid">
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="exercises"
+                                value="no"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am not doing home exercises for my workplace injury.
+                            </span>
+
+                        </label>
+
+
+                        <label class="option">
+
+                            <input
+                                type="radio"
+                                name="exercises"
+                                value="yes"
+                            >
+
+                            <span class="custom-check"></span>
+
+                            <span class="option-text">
+                                I am doing home exercises for my workplace injury.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-card">
+
+                    <div class="field-header">
+
+                        <label>
+                            List the exercises you are doing:
+                        </label>
+
+                        <span
+                            class="field-tick"
+                            data-for="exerciseList">
+                            ✓
+                        </span>
+
+                    </div>
+
+                    <textarea
+                        id="exerciseList"
+                        placeholder="List your exercises..."
+                    ></textarea>
+
+                </div>
+
+
+                <!-- OTHER INFORMATION -->
+
+                <div class="form-card">
+
+                    <div class="card-title">
+
+                        <div class="icon">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Other Information
+                            </h3>
+
+                            <p>
+                                Additional information about your claim/injury.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <textarea
+                        id="otherInformation"
+                        placeholder="I would like to provide the following additional information about my claim/injury..."
+                    ></textarea>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 PAGE 3
+            ====================================== -->
+
+            <section
+                class="form-page"
+                data-page="3">
+
+                <div class="page-heading">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            FINAL STEP
+                        </span>
+
+                        <h2>
+                            Certification & Submission
+                        </h2>
+
+                        <p>
+                            Review your information before submitting.
+                        </p>
+
+                    </div>
+
+                    <div class="page-number">
+                        03
+                    </div>
+
+                </div>
+
+
+                <!-- SUMMARY -->
+
+                <div class="summary-card">
+
+                    <div class="summary-header">
+
+                        <div>
+
+                            <span class="eyebrow">
+                                LIVE SUMMARY
+                            </span>
+
+                            <h3>
+                                Your Progress Report
+                            </h3>
+
+                        </div>
+
+                        <div class="summary-status">
+                            Ready to review
+                        </div>
+
+                    </div>
+
+
+                    <div class="summary-grid">
+
+                        <div>
+                            <span>Claim Number</span>
+                            <strong id="summaryClaim">
+                                20042047
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Return to Work</span>
+                            <strong id="summaryReturn">
+                                Not provided
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Work Status</span>
+                            <strong id="summaryWork">
+                                Not provided
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Recovery</span>
+                            <strong id="summaryRecovery">
+                                Not provided
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Pain Level</span>
+                            <strong>
+                                <span id="summaryPain">
+                                    5
+                                </span>/10
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Medical Treatment</span>
+                            <strong id="summaryTreatment">
+                                Not provided
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Medication</span>
+                            <strong id="summaryMedication">
+                                Not provided
+                            </strong>
+                        </div>
+
+                        <div>
+                            <span>Home Exercises</span>
+                            <strong id="summaryExercises">
+                                Not provided
+                            </strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CERTIFICATION -->
+
+                <div class="certification-card">
+
+                    <div class="certification-icon">
+                        ✓
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Certification
+                        </h3>
+
+                        <p>
+                            I certify that the information given on this form is true,
+                            correct and complete to the best of my knowledge.
+                        </p>
+
+                        <p>
+                            I agree to notify the Workers Compensation Board of Manitoba
+                            immediately once I return to any form of work and/or employment.
+                        </p>
+
+                        <p>
+                            I understand that it is an offence to knowingly make a false
+                            statement to the WCB.
+                        </p>
+
+                        <p>
+                            I understand that refusing to co-operate with, or follow my
+                            treatment, may result in the WCB reducing or suspending my benefits.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRIVACY -->
+
+                <label class="privacy-option">
+
+                    <input
+                        type="checkbox"
+                        id="privacy"
+                    >
+
+                    <span class="custom-checkbox"></span>
+
+                    <span>
+                        I understand that the Privacy Notice applies to the
+                        personal information collected in this document.
+                    </span>
+
+                </label>
+
+
+                <!-- SUBMIT -->
+
+                <div class="submit-section">
+
+                    <div>
+
+                        <span class="submit-label">
+                            FINAL STEP
+                        </span>
+
+                        <h3>
+                            Ready to submit?
+                        </h3>
+
+                        <p>
+                            Review the information above and submit your report.
+                        </p>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="submitButton"
+                        disabled>
+
+                        Submit Report
+
+                        <span>
+                            ✓
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <div
+                    id="successMessage"
+                    class="success-message hidden">
+
+                    <div class="success-icon">
+                        ✓
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Report submitted successfully
+                        </h3>
+
+                        <p>
+                            Your Worker Progress Report has been submitted.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        </form>
+
+
+        <!-- =========================================
+             NAVIGATION
+        ========================================== -->
+
+        <div class="navigation">
+
+            <button
+                type="button"
+                id="previousButton"
+                class="nav-secondary"
+                disabled>
+
+                ← Previous
+
+            </button>
+
+            <button
+                type="button"
+                id="nextButton"
+                class="nav-primary">
+
+                Next →
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div>
+            333 Broadway, Winnipeg, MB R3C 4W3
+        </div>
+
+        <div>
+            Phone: (204) 954-4321
+        </div>
+
+        <div>
+            Toll Free: 1-855-954-4321
+        </div>
+
+        <div>
+            Page <span id="footerPage">1</span> of 3
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

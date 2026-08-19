@@ -1,0 +1,973 @@
+:root {
+  --navy: #0d3c5a;
+  --blue: #117daf;
+  --ink: #183240;
+  --muted: #66808d;
+  --line: #d6e2e8;
+  --glass: #ffffff9c;
+
+  --green: #159b68;
+  --green-bg: #e7f7ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    125deg,
+    #c8eafa,
+    #e5edf9 45%,
+    #c8e7db
+  );
+
+  color: var(--ink);
+
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+
+  line-height: 1.45;
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* Background decoration */
+
+body::before {
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      #ffffffb8,
+      transparent 24rem
+    ),
+    radial-gradient(
+      circle at 90% 90%,
+      #9adebd82,
+      transparent 28rem
+    );
+
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: fixed;
+}
+
+
+/* =========================================
+   APP CONTAINER
+========================================= */
+
+.app-shell {
+  margin: 36px auto;
+  max-width: 1200px;
+  padding: 0 22px 42px;
+  position: relative;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.app-header {
+  align-items: end;
+
+  display: grid;
+
+  gap: 22px;
+
+  grid-template-columns:
+    auto
+    1fr
+    auto;
+
+  margin: 0 0 20px;
+}
+
+
+/* =========================================
+   WCB MANITOBA LOGO
+========================================= */
+
+.brand {
+  align-items: flex-start;
+
+  display: flex;
+
+  justify-content: flex-start;
+
+  min-width: 300px;
+}
+
+
+/*
+   Actual WCB Manitoba image
+*/
+
+.wcb-logo {
+  display: block;
+
+  width: 300px;
+
+  max-width: 100%;
+
+  height: auto;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   HEADER CONTENT
+========================================= */
+
+.header-content {
+  min-width: 0;
+}
+
+.eyebrow {
+  color: var(--blue);
+
+  font-size: 0.7rem;
+
+  font-weight: 850;
+
+  letter-spacing: 0.11em;
+
+  margin: 0 0 5px;
+
+  text-transform: uppercase;
+}
+
+h1 {
+  color: var(--navy);
+
+  font-size: clamp(
+    1.6rem,
+    3vw,
+    2.25rem
+  );
+
+  letter-spacing: -0.045em;
+
+  line-height: 1.08;
+
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--muted);
+
+  font-size: 0.9rem;
+
+  margin: 6px 0 0;
+}
+
+
+/* =========================================
+   CLAIM NUMBER
+========================================= */
+
+.claim-control {
+  color: var(--navy);
+
+  font-size: 0.72rem;
+
+  font-weight: 800;
+}
+
+.claim-control input {
+  background: #ffffffa8;
+
+  border: 1px solid #bed1dc;
+
+  border-radius: 7px;
+
+  display: block;
+
+  font: inherit;
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  margin-top: 5px;
+
+  padding: 8px;
+
+  width: 155px;
+}
+
+
+/* =========================================
+   TOOLBAR
+========================================= */
+
+.glass-toolbar {
+  align-items: center;
+
+  backdrop-filter: blur(14px);
+
+  background: var(--glass);
+
+  border: 1px solid #ffffffc9;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 12px 25px #29465b16;
+
+  color: #426271;
+
+  display: flex;
+
+  font-size: 0.84rem;
+
+  justify-content: space-between;
+
+  margin-bottom: 18px;
+
+  padding: 11px 14px;
+}
+
+.green-dot {
+  background: var(--green);
+
+  border-radius: 50%;
+
+  display: inline-block;
+
+  height: 8px;
+
+  margin-right: 6px;
+
+  width: 8px;
+}
+
+.toolbar-actions {
+  display: flex;
+
+  gap: 8px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+  border: 0;
+
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  font: inherit;
+
+  font-weight: 800;
+
+  padding: 9px 12px;
+
+  transition:
+    transform 0.16s ease,
+    box-shadow 0.16s ease,
+    background 0.16s ease;
+}
+
+.secondary {
+  background: #ffffffa8;
+
+  border: 1px solid #c8d9e0;
+
+  color: #365664;
+}
+
+.secondary:hover,
+.add-row:hover {
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   MAIN PAPER
+========================================= */
+
+.paper {
+  backdrop-filter: blur(16px);
+
+  background: #fffffff0;
+
+  border: 1px solid #ffffff;
+
+  border-radius: 17px;
+
+  box-shadow:
+    0 22px 46px #1d4e6730;
+
+  padding: 42px 48px;
+}
+
+
+/* =========================================
+   PAPER HEADING
+========================================= */
+
+.paper-heading {
+  align-items: start;
+
+  border-bottom: 1px solid var(--line);
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 26px;
+
+  padding-bottom: 20px;
+}
+
+.paper-heading h2 {
+  color: var(--navy);
+
+  font-size: 1.55rem;
+
+  letter-spacing: -0.04em;
+
+  margin: 0;
+}
+
+
+/* =========================================
+   WORKER META
+========================================= */
+
+.worker-meta {
+  align-items: end;
+
+  display: flex;
+
+  gap: 14px;
+}
+
+.worker-meta label {
+  color: #3c5a68;
+
+  font-size: 0.74rem;
+
+  font-weight: 800;
+}
+
+.worker-meta input {
+  border: 1px solid #c5d5dc;
+
+  border-radius: 6px;
+
+  display: block;
+
+  font: inherit;
+
+  margin-top: 5px;
+
+  padding: 8px;
+
+  width: 200px;
+}
+
+.worker-meta span {
+  color: var(--green);
+
+  font-size: 0.76rem;
+
+  font-weight: 800;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   EXPENSE SECTIONS
+========================================= */
+
+.expense-section {
+  border-bottom: 1px solid #e8eff2;
+
+  padding: 25px 0;
+}
+
+.section-title {
+  align-items: center;
+
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 15px;
+}
+
+
+/* =========================================
+   CHECK ICON
+========================================= */
+
+.check-icon {
+  align-items: center;
+
+  background: var(--green-bg);
+
+  border: 1px solid #bde9d1;
+
+  border-radius: 50%;
+
+  color: var(--green);
+
+  display: flex;
+
+  flex: none;
+
+  font-weight: 900;
+
+  height: 28px;
+
+  justify-content: center;
+
+  width: 28px;
+}
+
+.section-title h3 {
+  color: var(--navy);
+
+  font-size: 1rem;
+
+  margin: 0;
+}
+
+.section-title p {
+  color: var(--muted);
+
+  font-size: 0.8rem;
+
+  margin: 2px 0 0;
+}
+
+
+/* =========================================
+   ADD ROW BUTTON
+========================================= */
+
+.add-row {
+  background: #eaf6fb;
+
+  color: #08729f;
+
+  font-size: 0.78rem;
+
+  margin-left: auto;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.table-wrap {
+  overflow-x: auto;
+
+  width: 100%;
+}
+
+table {
+  border-collapse: separate;
+
+  border-spacing: 0 7px;
+
+  min-width: 800px;
+
+  width: 100%;
+}
+
+th {
+  color: #607985;
+
+  font-size: 0.69rem;
+
+  letter-spacing: 0.035em;
+
+  padding: 0 7px 3px;
+
+  text-align: left;
+
+  text-transform: uppercase;
+}
+
+td {
+  background: #f7fbfc;
+
+  border-bottom: 1px solid #e1ebef;
+
+  border-top: 1px solid #e1ebef;
+
+  padding: 0 7px;
+}
+
+td:first-child {
+  border-left: 1px solid #e1ebef;
+
+  border-radius: 7px 0 0 7px;
+}
+
+td:last-child {
+  border-radius: 0 7px 7px 0;
+
+  border-right: 1px solid #e1ebef;
+}
+
+td input,
+td select {
+  background: transparent;
+
+  border: 0;
+
+  color: var(--ink);
+
+  font: inherit;
+
+  min-width: 112px;
+
+  outline: none;
+
+  padding: 10px 2px;
+
+  width: 100%;
+}
+
+td select {
+  min-width: 92px;
+}
+
+
+/* =========================================
+   REMOVE ROW
+========================================= */
+
+.remove-row {
+  background: #fff0f0;
+
+  color: #bd3838;
+
+  font-size: 1.25rem;
+
+  line-height: 1;
+
+  padding: 5px 9px;
+}
+
+.remove-row:hover {
+  background: #ffe0e0;
+
+  transform: scale(1.05);
+}
+
+
+/* =========================================
+   REVIEW CARD
+========================================= */
+
+.review-card {
+  align-items: center;
+
+  background:
+    linear-gradient(
+      125deg,
+      #e9f8f3,
+      #e9f6fc
+    );
+
+  border: 1px solid #cfe9df;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 29px;
+
+  padding: 20px;
+}
+
+.review-card h3 {
+  color: var(--navy);
+
+  font-size: 1.02rem;
+
+  margin: 0;
+}
+
+.review-card p:not(.eyebrow) {
+  color: var(--muted);
+
+  font-size: 0.8rem;
+
+  margin: 4px 0 0;
+}
+
+.review-card strong {
+  color: var(--green);
+
+  font-size: 1.8rem;
+
+  letter-spacing: -0.05em;
+}
+
+
+/* =========================================
+   PRIVACY CHECKBOX
+========================================= */
+
+.privacy {
+  align-items: flex-start;
+
+  display: flex;
+
+  font-size: 0.82rem;
+
+  gap: 9px;
+
+  margin: 20px 0;
+}
+
+.privacy input {
+  accent-color: var(--green);
+
+  margin-top: 3px;
+}
+
+
+/* =========================================
+   SUBMIT
+========================================= */
+
+.submit-row {
+  align-items: center;
+
+  display: flex;
+
+  justify-content: space-between;
+}
+
+.submit-row button {
+  background:
+    linear-gradient(
+      135deg,
+      #159b68,
+      #087353
+    );
+
+  box-shadow:
+    0 8px 16px #159b6830;
+
+  color: white;
+
+  padding: 12px 17px;
+}
+
+.submit-row button span {
+  font-size: 1rem;
+
+  margin-left: 4px;
+}
+
+.submit-row button:hover {
+  box-shadow:
+    0 10px 20px #159b6845;
+
+  transform: translateY(-1px);
+}
+
+.submit-row #formMessage {
+  color: var(--green);
+
+  font-size: 0.83rem;
+
+  font-weight: 800;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+  color: #416272;
+
+  display: flex;
+
+  font-size: 0.73rem;
+
+  justify-content: space-between;
+
+  padding: 15px 8px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 720px) {
+
+  .app-shell {
+    margin-top: 20px;
+
+    padding: 0 10px 28px;
+  }
+
+
+  /* Header */
+
+  .app-header {
+    align-items: start;
+
+    grid-template-columns:
+      1fr;
+
+    gap: 14px;
+  }
+
+
+  /* Logo */
+
+  .brand {
+    min-width: 0;
+
+    width: 100%;
+  }
+
+  .wcb-logo {
+    width: 270px;
+
+    max-width: 90%;
+  }
+
+
+  /* Claim number */
+
+  .claim-control {
+    grid-column: auto;
+
+    width: 100%;
+  }
+
+  .claim-control input {
+    width: 100%;
+  }
+
+
+  /* Toolbar */
+
+  .glass-toolbar {
+    align-items: stretch;
+
+    flex-direction: column;
+
+    gap: 9px;
+  }
+
+  .toolbar-actions {
+    justify-content: stretch;
+  }
+
+  .toolbar-actions button {
+    flex: 1;
+  }
+
+
+  /* Main paper */
+
+  .paper {
+    border-radius: 12px;
+
+    padding: 28px 20px;
+  }
+
+
+  /* Heading */
+
+  .paper-heading {
+    align-items: stretch;
+
+    flex-direction: column;
+
+    gap: 18px;
+  }
+
+
+  /* Worker information */
+
+  .worker-meta {
+    align-items: stretch;
+
+    flex-direction: column;
+  }
+
+  .worker-meta input {
+    width: 100%;
+  }
+
+
+  /* Sections */
+
+  .section-title {
+    align-items: flex-start;
+  }
+
+  .section-title .add-row {
+    white-space: nowrap;
+  }
+
+
+  /* Review */
+
+  .review-card {
+    align-items: start;
+
+    flex-direction: column;
+
+    gap: 9px;
+  }
+
+
+  /* Submit */
+
+  .submit-row {
+    align-items: stretch;
+
+    flex-direction: column;
+
+    gap: 12px;
+  }
+
+  .submit-row button {
+    width: 100%;
+  }
+
+
+  /* Footer */
+
+  footer {
+    flex-direction: column;
+
+    gap: 3px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 430px) {
+
+  .wcb-logo {
+    width: 230px;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  .paper {
+    padding: 24px 15px;
+  }
+
+  .section-title {
+    flex-wrap: wrap;
+  }
+
+  .section-title .add-row {
+    margin-left: 40px;
+  }
+
+}
+
+
+/* =========================================
+   PRINT
+========================================= */
+
+@media print {
+
+  body {
+    background: white;
+  }
+
+  body::before {
+    display: none;
+  }
+
+  .app-shell {
+    margin: 0;
+
+    max-width: none;
+
+    padding: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .paper {
+    background: white;
+
+    border: 0;
+
+    border-radius: 0;
+
+    box-shadow: none;
+
+    padding: 26px;
+  }
+
+
+  /* Keep actual WCB logo visible when printing */
+
+  .brand {
+    display: flex;
+  }
+
+  .wcb-logo {
+    display: block;
+
+    width: 270px;
+
+    height: auto;
+  }
+
+
+  /* Keep footer */
+
+  footer {
+    padding: 12px 26px;
+  }
+
+
+  /* Prevent table rows from being split */
+
+  tr {
+    page-break-inside: avoid;
+  }
+
+
+  /* Remove interactive effects */
+
+  button {
+    box-shadow: none !important;
+  }
+}
